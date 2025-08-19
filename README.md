@@ -6,7 +6,7 @@ A full-stack application that allows users to play livestream video from an **RT
 
 ## 🚀 Live Demo
 
-[Live App URL](https://dummy-live-url.com)
+[Live App URL](https://livestream-player.onrender.com/)
 
 ## 📂 Repository
 
@@ -26,7 +26,7 @@ livestream-overlay-app/
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** React, TailwindCSS, Video.js
+- **Frontend:** React, TailwindCSS
 - **Backend:** Python (Flask), MongoDB, PyMongo, Gunicorn
 - **Streaming:** RTSP-compatible video player
 
@@ -167,11 +167,7 @@ http://localhost:5000/api
 }
 ```
 
-#### 3️⃣ Get Overlay by ID
-
-**GET** `/overlays/<id>`
-
-#### 4️⃣ Update Overlay
+#### 3️⃣ Update Overlay
 
 **PUT** `/overlays/<id>`
 
@@ -201,7 +197,7 @@ http://localhost:5000/api
 }
 ```
 
-#### 5️⃣ Delete Overlay
+#### 4️⃣ Delete Overlay
 
 **DELETE** `/overlays/<id>`
 
@@ -220,7 +216,7 @@ http://localhost:5000/api
 
 ### ▶️ How to Use
 
-1. Open the app in browser (`http://localhost:5173` or Live URL).
+1. Open the app in browser (`http://localhost:5173` or `https://livestream-player.onrender.com/`).
 2. Enter an **RTSP URL** in the input field.
 3. Click **Play** to start livestream.
 4. Use **controls** (Play, Pause, Volume).
@@ -240,7 +236,7 @@ http://localhost:5000/api
 - **Code Repo:** [GitHub](https://github.com/Kalyanpandaga/livestream-overlay-app)
 - **API Documentation:** Included above
 - **User Documentation:** Included above
-- **Live URL:** [Demo](https://dummy-live-url.com)
+- **Live URL:** [Demo](https://livestream-player.onrender.com/)
 
 ---
 

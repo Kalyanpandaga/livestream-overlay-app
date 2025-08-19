@@ -80,7 +80,7 @@ const OverlayList = ({
                   {overlay.type}
                 </span>
                 <span className="text-sm text-gray-500">
-                  {overlay.width} × {overlay.height}
+                  {overlay.width?.toFixed(2)} × {overlay.height?.toFixed(2)}
                 </span>
               </div>
 
@@ -100,7 +100,7 @@ const OverlayList = ({
               </div>
 
               <div className="text-xs text-gray-500 mt-1">
-                Position: ({overlay.x}, {overlay.y})
+                Position: ({overlay.x?.toFixed(2)}, {overlay.y?.toFixed(2)})
               </div>
             </div>
 
